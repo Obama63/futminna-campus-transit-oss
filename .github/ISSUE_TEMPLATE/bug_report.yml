@@ -1,0 +1,40 @@
+name: Bug Report
+description: Report a problem with Campus Transit 
+title: "[BUG]"
+labels: ["bug"]
+body:
+- type: markdown
+  attributes:
+   value: "Thank you for reporting a probem."
+  
+- type: textarea
+  id: description
+  attributes:
+    label: Bug Description
+    description: Explain the problem.
+    placeholder: Describe what happened.
+  validations:
+    required: true
+
+- type: textera 
+  id: steps
+  attributes:
+    label: Steps to Reproduce
+    description: How can we reproduce the problem?
+  validations:
+    required: true
+
+- type: textera
+  id: expected
+  attributes:
+    labels: Expected Behaviour 
+    descriptin: what should have happened?
+  validations:
+    required: true
+
+- type: input
+  id: device
+  attributes:
+    label: Device or Browser
+    placeholder: Windowa, Android, Chrome,etc.
+   
